@@ -1,0 +1,5 @@
+# JagoData Embed Widgets SDK
+- [Studio Playground](https://jaster389.github.io/jagodata-embed-widgets/)
+- [jsDelivr CDN](https://cdn.jsdelivr.net/gh/jaster389/jagodata-embed-widgets@main/jagodata-widget.min.js)
+- [Official Widget Hub](https://tamwong.com/embed-widgets)
+- [Developer Docs](https://tamwong.com/developer)

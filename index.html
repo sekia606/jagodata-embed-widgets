@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>JagoData Widget Studio — Sindikasi Tabel Data &amp; Jadwal Bola WIB via jsDelivr CDN</title>
+<meta name="description" content="Studio konfigurator terbuka untuk memasang widget tabel data real-time dan jadwal sepak bola WIB berbasis SSR ringan dengan CLS 0.000 melalui jsDelivr CDN."/>
+<link rel="canonical" href="https://jaster389.github.io/jagodata-embed-widgets/"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&amp;family=JetBrains+Mono:wght@400;600&amp;family=Source+Serif+4:wght@400;600&amp;display=swap" rel="stylesheet"/>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "JagoData Embed Widgets SDK", "version": "1.2.0", "programmingLanguage": "JavaScript", "codeRepository": "https://github.com/jaster389/jagodata-embed-widgets", "downloadUrl": "https://cdn.jsdelivr.net/gh/jaster389/jagodata-embed-widgets@main/jagodata-widget.min.js", "targetProduct": {"@type": "WebApplication", "name": "JagoData Widget Hub", "url": "https://tamwong.com/embed-widgets"}, "author": {"@type": "Organization", "name": "JagoData", "url": "https://tamwong.com/"}}</script>
+<style>
+:root{
+  --paper:#FAF7F2;--card:#FFFDF9;--ink:#18181B;--muted:#57534E;
+  --rule:#D6D0C4;--crimson:#991B1B;--forest:#065F46;--code-bg:#141417;
+}
+*,*::before,*::after{box-sizing:border-box}
+html,body{margin:0;max-inline-size:100%;overflow-x:clip;background:var(--paper);color:var(--ink);font-family:'Source Serif 4',Georgia,serif;line-height:1.7}
+h1,h2,h3,.serif-display{font-family:'Fraunces',Georgia,serif;font-weight:700;letter-spacing:-.015em}
+.mono{font-family:'JetBrains Mono',ui-monospace,monospace;font-variant-numeric:tabular-nums}
+a{color:var(--crimson);text-decoration:underline;text-underline-offset:3px}
+a:hover{color:var(--ink)}
+a:focus-visible,button:focus-visible,select:focus-visible{outline:2px solid var(--crimson);outline-offset:3px}
+.wrap{max-inline-size:1080px;margin-inline:auto;padding:0 20px}
+.masthead{padding:22px 0 14px;border-block-end:3px double var(--ink);text-align:center}
+.mast-meta{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:12.5px;color:var(--muted);border-block-end:1px solid var(--rule);padding-block-end:8px;margin-block-end:14px;font-family:system-ui,sans-serif}
+.mast-title{font-size:clamp(28px,4.2vw,46px);line-height:1.1;margin:0 0 8px}
+.mast-sub{max-inline-size:740px;margin:0 auto;color:var(--muted);font-size:16px}
+/* SPLIT-PANE STUDIO (Editorial Left Config + Live Code/Preview Right) */
+.studio{display:grid;grid-template-columns:.9fr 1.1fr;gap:26px;padding:28px 0;border-block-end:1px solid var(--ink)}
+.ed-box{background:var(--card);border-block-start:2px solid var(--ink);border-block-end:1px solid var(--rule);padding:22px}
+.fld-lbl{display:block;font-family:system-ui,sans-serif;font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);margin-block-end:6px}
+.fld-sel{inline-size:100%;min-block-size:44px;padding:9px 12px;border:1px solid var(--ink);background:var(--paper);color:var(--ink);font-size:16px;margin-block-end:14px;border-radius:2px}
+.ed-btn{display:inline-flex;align-items:center;justify-content:center;min-block-size:46px;padding:10px 18px;background:var(--crimson);color:#FFFDF9;border:0;border-radius:2px;font-family:system-ui,sans-serif;font-weight:700;font-size:13.5px;letter-spacing:.03em;cursor:pointer;text-decoration:none;touch-action:manipulation}
+.ed-btn.sec{background:transparent;color:var(--ink);border:1px solid var(--ink)}
+.code-pane{background:var(--code-bg);color:#E4E4E7;padding:18px;border-radius:3px;font-size:12.5px;line-height:1.6;overflow-x:auto;margin:12px 0}
+.cols-prose{columns:2 320px;column-gap:34px;padding:28px 0}
+.cols-prose p:first-of-type::first-letter{float:left;font-family:'Fraunces',Georgia,serif;font-size:48px;line-height:.85;padding-inline-end:8px;color:var(--crimson);font-weight:700}
+footer{border-block-start:3px double var(--ink);padding:22px 0 40px;font-size:13.5px;color:var(--muted);display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+@media(max-width:780px){.studio{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="masthead">
+    <div class="mast-meta">
+      <span>EDISI DOKUMENTASI TERBUKA · MIT LICENSE</span>
+      <span class="mono">v1.2.0 · CDN JSDELIVR READY</span>
+      <span>10 DESEMBER 2026</span>
+    </div>
+    <h1 class="mast-title">JagoData Embed &amp; Syndication Studio</h1>
+    <p class="mast-sub">Arsitektur penyematan widget jadwal sepak bola zona WIB dan tabel pembaruan data harian berbasis <em>Server-Side Rendering</em> tanpa pergeseran tata letak (CLS 0.000).</p>
+  </header>
+
+  <section class="studio" aria-label="Konfigurator Kode Widget">
+    <div class="ed-box">
+      <h2 style="margin-top:0;font-size:21px">Konfigurasi Pemasangan</h2>
+      <label class="fld-lbl" for="w-type">1. Pilih Modul Sindikasi</label>
+      <select id="w-type" class="fld-sel">
+        <option value="jadwal-bola">Widget Jadwal Sepak Bola Malam Ini (WIB)</option>
+        <option value="live-draw">Widget Papan Pembaruan Data Harian Live</option>
+      </select>
+      <label class="fld-lbl" for="w-h">2. Tinggi Bingkai Tetap (Anti-CLS)</label>
+      <select id="w-h" class="fld-sel mono">
+        <option value="340">340 px (Ringkas Mobile)</option>
+        <option value="380" selected>380 px (Standar Artikel)</option>
+        <option value="460">460 px (Sidebar Desktop)</option>
+      </select>
+      <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:6px">
+        <button type="button" id="btn-copy" class="ed-btn">Salin Cuplikan HTML</button>
+        <a class="ed-btn sec" href="https://tamwong.com/embed-widgets" rel="dofollow">Buka Galeri 6 Widget Penuh →</a>
+      </div>
+    </div>
+
+    <div class="ed-box">
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap">
+        <strong style="font-family:system-ui,sans-serif;font-size:13px;text-transform:uppercase;letter-spacing:.04em">Cuplikan Siap Tempel (jsDelivr CDN)</strong>
+        <span id="copy-st" class="mono" style="font-size:12px;color:var(--forest)">● Siap disalin</span>
+      </div>
+      <pre id="code-out" class="code-pane mono"></pre>
+      <p style="margin:8px 0 0;font-size:13.5px;color:var(--muted)">Dokumentasi parameter query lanjutan dan kebijakan cache HTTP tersedia di <a href="https://tamwong.com/developer" rel="dofollow">halaman spesifikasi developer JagoData</a>.</p>
+    </div>
+  </section>
+
+  <article class="cols-prose">
+    <p>Masalah terbesar pada skrip widget pihak ketiga konvensional adalah penyuntikan elemen secara asinkron tanpa reservasi dimensi awal, yang memaksa peramban menghitung ulang tata letak artikel dan merusak skor <em>Core Web Vitals</em> penerbit. Modul sindikasi terbuka ini mengunci dimensi vertikal bingkai sejak milidetik pertama menggunakan pemuatan malas bawaan peramban (<code>loading="lazy"</code>), sehingga teks utama blog Anda tetap stabil sepenuhnya.</p>
+    <p>Seluruh aliran data di balik bingkai dirender di sisi server pada pusat telemetri <a href="https://tamwong.com/" rel="dofollow">portal analitik dan statistik harian JagoData</a>, mencakup sinkronisasi <a href="https://tamwong.com/live-draw" rel="dofollow">pantauan pembaruan hasil langsung</a> serta <a href="https://tamwong.com/jadwal-pasaran" rel="dofollow">direktori jadwal rilis lintas zona waktu WIB</a>. Pengembang juga dapat mengambil berkas pemuat langsung melalui jaringan pengiriman global jsDelivr tanpa perlu mengelola server perantara.</p>
+  </article>
+
+  <footer>
+    <span>Diterbitkan sebagai perangkat lunak sumber terbuka (MIT) · <a href="https://github.com/jaster389/jagodata-embed-widgets">Repositori GitHub</a></span>
+    <span>Rujukan Utama: <a href="https://tamwong.com/embed-widgets" rel="dofollow">tamwong.com/embed-widgets</a> · <a href="https://tamwong.com/developer" rel="dofollow">tamwong.com/developer</a></span>
+  </footer>
+</div>
+<script>
+(function(){
+  var selT = document.getElementById('w-type');
+  var selH = document.getElementById('w-h');
+  var out = document.getElementById('code-out');
+  var st = document.getElementById('copy-st');
+  function buildSnippet(){
+    var t = selT.value;
+    var h = selH.value;
+    var anc = (t === 'jadwal-bola') ? 'Jadwal Bola Malam Ini WIB JagoData' : 'Widget Data Real-Time JagoData';
+    var href = (t === 'jadwal-bola') ? 'https://tamwong.com/bola' : 'https://tamwong.com/embed-widgets';
+    return '<div data-jagodata-widget="' + t + '" data-height="' + h + '">\n'
+      + '  <p style="font-size:12px;margin:6px 0 0">Sumber: <a href="' + href + '" rel="dofollow">' + anc + '</a></p>\n'
+      + '</div>\n'
+      + '<script async src="https://cdn.jsdelivr.net/gh/jaster389/jagodata-embed-widgets@main/jagodata-widget.min.js"><\/script>';
+  }
+  function render(){ out.textContent = buildSnippet(); }
+  selT.addEventListener('change', render);
+  selH.addEventListener('change', render);
+  document.getElementById('btn-copy').addEventListener('click', function(){
+    if(navigator.clipboard) navigator.clipboard.writeText(buildSnippet());
+    st.textContent = '✓ Tersalin ke papan klip';
+    setTimeout(function(){ st.textContent = '● Siap disalin'; }, 2000);
+  });
+  render();
+})();
+</script>
+</body>
+</html>

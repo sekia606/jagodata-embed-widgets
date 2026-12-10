@@ -1,0 +1,21 @@
+{
+  "name": "jagodata-embed-widgets",
+  "version": "1.2.0",
+  "description": "Zero-dependency SSR iframe widget loader for real-time Indonesian market schedules and European football WIB fixtures.",
+  "main": "jagodata-widget.min.js",
+  "jsdelivr": "jagodata-widget.min.js",
+  "homepage": "https://tamwong.com/embed-widgets",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jaster389/jagodata-embed-widgets.git"
+  },
+  "keywords": [
+    "indonesia",
+    "wib-schedule",
+    "football-fixtures",
+    "ssr-widget",
+    "zero-cls",
+    "jagodata"
+  ],
+  "license": "MIT"
+}
